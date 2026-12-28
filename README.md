@@ -1,5 +1,5 @@
 # DoD IT Spending Analysis (FY2025)
-**Author:** Zee Wood Alston | **Portfolio:** [zerowood](https://github.com/zerowood)
+**Author:** Zee Wood Alston | **Portfolio:** [zee-woodalston](https://github.com/zee-woodalston)
 **Data Source:** USAspending.gov API (PSC Category D)
 
 ## Executive Overview
